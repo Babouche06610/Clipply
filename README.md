@@ -10,7 +10,7 @@ Clipply keeps what you copy, text and pictures, in a rotary card file. Turn it, 
 
 Free, no ads, no account. Windows 10 and 11, 64-bit. One `.exe`, nothing to install.
 
-**[Download Clipply](https://github.com/Babouche06610/Clipply/releases/latest/download/Clipply.exe)** · [Support BOX² Studio](https://buymeacoffee.com/box2studio)
+**[Download Clipply](https://box2-panel.runemodpro.workers.dev/dl/clipply)** · [Support BOX² Studio](https://buymeacoffee.com/box2studio)
 
 ## Why use it
 
