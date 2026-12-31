@@ -1,0 +1,19 @@
+[package]
+name = "gfx"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+eframe.workspace = true
+egui.workspace = true
+glow.workspace = true
+glam.workspace = true
+bytemuck.workspace = true
+image.workspace = true
+suite.workspace = true
+sys.workspace = true
+ab_glyph = "0.2"
+raw-window-handle = "0.6"
+
+[lints] # kit_lint
+workspace = true

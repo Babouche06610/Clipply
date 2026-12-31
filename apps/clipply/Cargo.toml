@@ -1,0 +1,26 @@
+[package]
+name = "clipply"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "Clipply"
+path = "src/main.rs"
+
+[dependencies]
+gfx.workspace = true
+sys.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+image.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+arboard = { version = "3", default-features = false, features = ["image-data"] }
+global-hotkey = "0.7"
+windows = { version = "0.61", features = ["Win32_Foundation", "Win32_System_DataExchange", "Win32_System_Memory", "Win32_UI_WindowsAndMessaging"] }
+
+[build-dependencies]
+embed-resource = "3"
+
+[lints]
+workspace = true

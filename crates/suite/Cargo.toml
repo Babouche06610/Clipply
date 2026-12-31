@@ -1,0 +1,14 @@
+[package]
+name = "suite"
+version.workspace = true
+edition.workspace = true
+description = "What every BOX² Studio app shares: updates from the studio panel."
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+sys.workspace = true
+sha2 = "0.10"
+
+[lints]
+workspace = true
